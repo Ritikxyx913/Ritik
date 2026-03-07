@@ -45,7 +45,7 @@ def health():
     return json.dumps({'status': 'ok', 'uptime': get_uptime()})
 
 # Environment variables with YOUR TOKEN
-TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '8383721588:AAFjv0zzO1sAcFsM3k6lR8I9TSwHM6XHHVQ')
+TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN', '8383721588:AAEltLrqexwOGSYMagkJsLeIbfzmK64gUa8')
 OWNER_ID = int(os.environ.get('OWNER_ID', 7964730489))
 ADMIN_ID = int(os.environ.get('ADMIN_ID', 7964730489))
 YOUR_USERNAME = os.environ.get('YOUR_USERNAME', '@Xyzr4')
